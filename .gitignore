@@ -1,0 +1,4 @@
+foto/
+*.log
+__pycache__/
+venv/
