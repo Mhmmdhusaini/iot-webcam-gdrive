@@ -2,3 +2,6 @@ foto/
 *.log
 __pycache__/
 venv/
+unduhan/
+credentials.json
+token.json

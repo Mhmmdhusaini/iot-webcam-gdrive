@@ -15,3 +15,9 @@ FILE_LOG = FOLDER_PROYEK / "webcam.log"
 # Isi manual jika deteksi otomatis gagal, misal: r"G:\My Drive"
 LOKASI_MY_DRIVE = None
 NAMA_FOLDER_TUJUAN = "Webcam-IoT"
+
+# --- Unduh dari Google Drive (unduh_drive.py) ---
+FOLDER_UNDUHAN = FOLDER_PROYEK / "unduhan"
+FILE_CREDENTIALS = FOLDER_PROYEK / "credentials.json"   # dari Google Cloud
+FILE_TOKEN = FOLDER_PROYEK / "token.json"               # dibuat otomatis
+FILE_LOG_UNDUH = FOLDER_PROYEK / "unduh.log"
